@@ -1,0 +1,12 @@
+name: playerdata
+version: '1.0-SNAPSHOT'
+main: io.github.veryrrdefine.playerdata.Playerdata
+api-version: '1.21'
+permissions:
+  playerdata.killme:
+    description: Killme
+    default: true
+commands:
+  killme:
+    description: Kill me (Damage 131072 HP)
+    permission: playerdata.killme
