@@ -6,7 +6,13 @@ permissions:
   playerdata.killme:
     description: Killme
     default: true
+  playerdata.baixie:
+    description: Baixie
+    default: true
 commands:
   killme:
     description: Kill me (Damage 131072 HP)
     permission: playerdata.killme
+  bx:
+    description: send /bx
+    permission: playerdata.baixie
